@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<ruleset name="Talent Board">
+    <description>WordPress Coding Standards for the Talent Board theme and core plugin.</description>
+
+    <arg value="ps"/>
+    <arg name="basepath" value="."/>
+    <arg name="colors"/>
+    <arg name="extensions" value="php"/>
+
+    <file>app/public/wp-content/plugins/talentboard-core</file>
+    <file>app/public/wp-content/themes/talentboard</file>
+
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+    <exclude-pattern>*/node_modules/*</exclude-pattern>
+    <exclude-pattern>*/uploads/*</exclude-pattern>
+
+    <config name="testVersion" value="8.0-"/>
+
+    <rule ref="WordPress"/>
+    <rule ref="WordPress-Extra"/>
+    <rule ref="WordPress-Docs"/>
+    <rule ref="PHPCompatibilityWP"/>
+
+    <rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+        <properties>
+            <property name="prefixes" type="array">
+                <element value="talentboard"/>
+            </property>
+        </properties>
+    </rule>
+</ruleset>

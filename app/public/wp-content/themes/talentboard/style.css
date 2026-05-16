@@ -1,0 +1,382 @@
+/*
+Theme Name: Talent Board
+Theme URI: https://tb.xo.je/wp/jobs/
+Author: Tharun Mohite Vasanth
+Description: Custom job board theme for the Talent Board WordPress portfolio project.
+Version: 1.0.0
+Author URI: https://tharun-2612.github.io
+Text Domain: talentboard
+*/
+:root {
+    --tb-bg: #f6f7f9;
+    --tb-text: #18202a;
+    --tb-muted: #657080;
+    --tb-line: #d9dee7;
+    --tb-panel: #ffffff;
+    --tb-accent: #0f766e;
+    --tb-accent-dark: #115e59;
+    --tb-warm: #b45309;
+}
+
+body {
+    margin: 0;
+    background: var(--tb-bg);
+    color: var(--tb-text);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: var(--tb-accent-dark);
+}
+
+.tb-site-header,
+.tb-site-footer {
+    width: min(1120px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+.tb-site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--tb-line);
+}
+
+.tb-brand {
+    color: var(--tb-text);
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.tb-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tb-site-footer {
+    padding: 28px 0;
+    color: var(--tb-muted);
+    border-top: 1px solid var(--tb-line);
+}
+
+.tb-shell {
+    width: min(1120px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 48px 0;
+}
+
+.tb-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(280px, 0.7fr);
+    gap: 32px;
+    align-items: end;
+    padding: 48px 0 56px;
+}
+
+.tb-hero h1 {
+    max-width: 760px;
+    margin: 0 0 16px;
+    font-size: clamp(2.4rem, 6vw, 5rem);
+    line-height: 0.98;
+    letter-spacing: 0;
+}
+
+.tb-kicker {
+    margin: 0 0 12px;
+    color: var(--tb-warm);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.tb-search,
+.tb-filters,
+.tb-form {
+    display: grid;
+    gap: 12px;
+}
+
+.tb-search {
+    grid-template-columns: 1fr auto;
+}
+
+input,
+select,
+textarea,
+button {
+    box-sizing: border-box;
+    width: 100%;
+    border: 1px solid var(--tb-line);
+    border-radius: 6px;
+    padding: 12px 14px;
+    font: inherit;
+}
+
+button,
+.tb-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    border-color: var(--tb-accent);
+    background: var(--tb-accent);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.tb-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.tb-card,
+.tb-panel {
+    border: 1px solid var(--tb-line);
+    border-radius: 8px;
+    background: var(--tb-panel);
+    padding: 22px;
+}
+
+.tb-card h2,
+.tb-card h3 {
+    margin-top: 0;
+}
+
+.tb-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0;
+    color: var(--tb-muted);
+}
+
+.tb-job-detail {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    gap: 32px;
+}
+
+.tb-content {
+    max-width: 740px;
+}
+
+.tb-wide-form {
+    max-width: 760px;
+}
+
+label {
+    display: grid;
+    gap: 6px;
+    font-weight: 700;
+}
+
+@media (max-width: 760px) {
+    .tb-hero,
+    .tb-job-detail,
+    .tb-search {
+        grid-template-columns: 1fr;
+    }
+
+    .tb-shell {
+        padding: 32px 0;
+    }
+}
+
+.tb-grid.is-loading {
+    opacity: 0.55;
+    pointer-events: none;
+}
+
+.tb-job-card {
+    display: grid;
+    gap: 12px;
+    align-content: space-between;
+}
+
+.tb-results-count,
+.tb-muted {
+    color: var(--tb-muted);
+}
+
+.tb-dashboard-hero {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 28px;
+}
+
+.tb-dashboard-hero h1 {
+    margin: 0;
+    font-size: clamp(2.2rem, 5vw, 4.5rem);
+    line-height: 1;
+}
+
+.tb-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.tb-stats article {
+    border: 1px solid var(--tb-line);
+    border-radius: 8px;
+    background: var(--tb-panel);
+    padding: 18px;
+}
+
+.tb-stats strong {
+    display: block;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.tb-stats span {
+    color: var(--tb-muted);
+}
+
+.tb-dashboard-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(320px, 0.8fr);
+    gap: 24px;
+}
+
+.tb-row-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.tb-row-card h3 {
+    margin: 0 0 4px;
+}
+
+.tb-row-card p {
+    margin: 0;
+    color: var(--tb-muted);
+}
+
+.tb-status {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    padding: 6px 10px;
+    font-size: 0.85rem;
+    font-weight: 800;
+}
+
+.tb-status-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.tb-status-reviewed {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.tb-status-shortlisted {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.tb-status-rejected {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+@media (max-width: 760px) {
+    .tb-dashboard-grid,
+    .tb-dashboard-hero {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: start;
+    }
+
+    .tb-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.tb-hp {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.tb-advanced-filters {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+}
+
+.tb-card-actions,
+.tb-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.tb-actions form {
+    margin: 0;
+}
+
+.tb-actions button,
+.tb-save-job {
+    width: auto;
+    padding: 9px 12px;
+}
+
+.tb-save-job {
+    border-color: var(--tb-line);
+    background: #fff;
+    color: var(--tb-text);
+}
+
+.tb-save-job.is-saved {
+    border-color: var(--tb-accent);
+    background: #ccfbf1;
+    color: var(--tb-accent-dark);
+}
+
+.tb-danger {
+    border-color: #dc2626;
+    background: #dc2626;
+}
+
+.tb-inline {
+    display: flex;
+    grid-template-columns: none;
+    align-items: center;
+    gap: 8px;
+}
+
+.tb-inline input {
+    width: auto;
+}
+
+@media (max-width: 900px) {
+    .tb-advanced-filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .tb-advanced-filters {
+        grid-template-columns: 1fr;
+    }
+}

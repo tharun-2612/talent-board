@@ -1,0 +1,30 @@
+# Local environment
+.env
+.env.local
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# WordPress generated files
+/app/public/wp-config.php
+/app/public/wp-content/uploads/
+/app/public/wp-content/upgrade/
+/app/public/wp-content/cache/
+/app/public/wp-content/debug.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build and test output
+/.phpcs-cache
+/.phpunit.result.cache
+/coverage/
+/dist/
+/build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

@@ -1,0 +1,17 @@
+{
+  "name": "talent-board",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Advanced WordPress job portal portfolio project.",
+  "scripts": {
+    "setup": "npm install && composer install",
+    "start": "docker compose up",
+    "lint:php": "composer run lint:php",
+    "fix:php": "composer run fix:php",
+    "format": "prettier --write \"**/*.{md,json,yml,yaml,css,js}\"",
+    "format:check": "prettier --check \"**/*.{md,json,yml,yaml,css,js}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3"
+  }
+}
