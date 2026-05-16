@@ -10,6 +10,7 @@ Talent Board is a production-style WordPress job platform built for a developer 
 ## Live Demo
 
 - Job board: https://tb.xo.je/wp/jobs/
+- Repository: https://github.com/tharun-2612/talent-board
 - Portfolio: https://tharun-2612.github.io
 
 ## What This Project Demonstrates
